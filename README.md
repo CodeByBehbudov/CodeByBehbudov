@@ -1,41 +1,70 @@
- 👋 Hi, I'm Kamran
+# 👋 Hi, I'm Kamran
 
-### 💻 Software Developer | Frontend Development | AI
+### Backend Development | IT Support | System Administration
 
-I'm an aspiring software developer from Germany 🇩🇪 with a strong interest in modern web development and artificial intelligence.
+I'm a technology enthusiast based in Germany, developing my skills in backend software development, IT support and system administration.
 
-🎓 Currently training as a **Fachinformatiker für Anwendungsentwicklung**  
-🤖 Expanding my skills in **AI & Software Development**  
-🌱 Currently learning and improving my **Frontend Development** skills  
-🚀 Building practical projects for my developer portfolio
+- 🐍 Python, Django & Django REST Framework
+- 💻 First & Second Level IT Support
+- 🔧 Practical experience in technical IT support
+- 🎓 Software development training at Developer Akademie
+- 🚀 Interested in Cloud Computing and DevOps
 
 ## 🛠️ Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
-</p>
+![Tech Stack](https://skillicons.dev/icons?i=python,django,sqlite,html,css,js,git,github,vscode)
 
-## 💻 Current Focus
+## 📚 Current Focus
 
-- 🌐 Responsive Web Development
-- 🎨 Modern Frontend Development
-- 🤖 AI-assisted Software Development
-- 🔧 Git & GitHub
-- 📚 Continuous learning and improving my development skills
+- Python Backend Development
+- Django & Django REST Framework
+- REST API Development
+- Database Management
+- Automated Testing
+- IT Support & Troubleshooting
+- Windows Server & Active Directory
+- PowerShell & Networking
+- Cloud Computing & DevOps Fundamentals
 
-## 🚀 Projects
+## 🚀 My Projects
 
-More projects are coming soon.
+### 📋 KanMind Backend
 
-Currently working on:
-- 🍜 [**Sakura Ramen**](https://codebybehbudov.github.io/sakura-ramen/)-Responsive restaurant webseite
-- 🖥️ **Gaming PC Website** – Frontend web project
-- 💼 **Developer Portfolio** – Personal portfolio website
+A REST API for managing Kanban boards, tasks, team members and comments.
 
-## 📫 Connect with me
+- Python, Django & Django REST Framework
+- 16 API endpoints
+- Token Authentication
+- User Permissions
+- SQLite Database
+- 66 passing automated tests
+- 96.61% local test coverage
 
-I'm open to connecting with other developers and learning from the developer community.
+[View Repository](https://github.com/CodeByBehbudov/KanMind--Backend)
+
+### 🌍 Travel Blog
+
+Responsive travel website built with HTML and CSS as a team project.
+
+[View Repository](https://github.com/CodeByBehbudov/travel-blog-gruppenarbeit)
+
+### 🍜 Sakura Ramen
+
+Responsive restaurant website built with HTML and CSS.
+
+[View Repository](https://github.com/CodeByBehbudov/sakura-ramen)
+
+## 🎯 Career Goals
+
+- Junior Backend Developer
+- IT Support Specialist
+- IT System Administrator
+- Cloud & DevOps Engineer
+
+## 🤝 Connect with me
+
+Open to junior IT opportunities, professional networking and continuous learning.
 
 ---
 
-⭐ **Always learning. Always building.**
+⭐ Always learning. Always building.
